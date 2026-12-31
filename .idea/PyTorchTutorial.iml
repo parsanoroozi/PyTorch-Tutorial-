@@ -5,7 +5,7 @@
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/.venv-gpu" />
     </content>
-    <orderEntry type="jdk" jdkName="~\Desktop\AI course\PyTorch\.venv-directml" jdkType="Python SDK" />
+    <orderEntry type="jdk" jdkName="~\Desktop\AI Course\8-PyTorch\25h-course\PyTorch-Tutorial-\.venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
 </module>
